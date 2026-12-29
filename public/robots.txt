@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://edspireacademy.in/sitemap.xml
